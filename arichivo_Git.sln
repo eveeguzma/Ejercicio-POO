@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arichivo_Git", "arichivo_Git\arichivo_Git.csproj", "{0C2D0193-5262-4267-911A-64A9CCB10ADC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C2D0193-5262-4267-911A-64A9CCB10ADC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C2D0193-5262-4267-911A-64A9CCB10ADC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C2D0193-5262-4267-911A-64A9CCB10ADC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C2D0193-5262-4267-911A-64A9CCB10ADC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4A05CD6F-BBDF-4E0B-8DD7-680042EB2DD0}
+	EndGlobalSection
+EndGlobal
